@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cbcampb25/portivera",
+  "title": "Portivera",
+  "description": "Read and update rental-property books in your Portivera workspace. Sign in with your browser.",
+  "repository": {
+    "url": "https://github.com/cbcampb25/portivera-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://portivera.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.portivera.com/mcp"
+    }
+  ]
+}
