@@ -63,4 +63,4 @@ Portivera does not collect rent, provide a tenant portal, file taxes, or connect
 | `assets/logo.svg` | Square product mark, cropped from the Portivera wordmark |
 | `assets/logo-wordmark.svg` | The existing wordmark, included for reference |
 
-No license file is included. A license has not been chosen yet. The official Cursor Marketplace requires an open-source plugin repository, so a license would need to be decided before that submission.
+This repository is licensed under the MIT License. See [LICENSE](LICENSE).

@@ -6,6 +6,8 @@
     "name": "Aletheon LLC"
   },
   "homepage": "https://portivera.com",
+  "repository": "https://github.com/cbcampb25/portivera-mcp",
+  "license": "MIT",
   "keywords": [
     "mcp",
     "portivera",
@@ -15,6 +17,5 @@
     "landlords",
     "rental-owners"
   ],
-  "logo": "assets/logo.svg",
-  "repository": "https://github.com/cbcampb25/portivera-mcp"
+  "logo": "assets/logo.svg"
 }
