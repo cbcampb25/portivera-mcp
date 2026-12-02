@@ -1,0 +1,20 @@
+{
+  "name": "portivera",
+  "version": "1.0.0",
+  "description": "Connect Cursor to your Portivera workspace to read and update rental-property records. Sign in with your browser. Portivera is a rental-owner bookkeeping app from Aletheon LLC.",
+  "author": {
+    "name": "Aletheon LLC"
+  },
+  "homepage": "https://portivera.com",
+  "keywords": [
+    "mcp",
+    "portivera",
+    "real-estate",
+    "rentals",
+    "bookkeeping",
+    "landlords",
+    "rental-owners"
+  ],
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/cbcampb25/portivera-mcp"
+}

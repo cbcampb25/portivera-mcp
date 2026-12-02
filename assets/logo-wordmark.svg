@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <rect width="1200" height="400" fill="#f6f7f3"/>
+  <g transform="translate(80,120)">
+    <rect x="0" y="0" width="160" height="160" rx="42" fill="#173c37"/>
+    <g transform="translate(40,40)" fill="none" stroke="#dce6c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 100 V28 h80 v72"/>
+      <path d="M8 100 h104"/>
+      <path d="M36 52 h32"/>
+      <path d="M36 72 h32"/>
+      <path d="M68 28 v72"/>
+    </g>
+    <text x="200" y="108" font-family="Manrope, DM Sans, Arial, sans-serif" font-size="110" font-weight="750" letter-spacing="-4" fill="#203c3a">Portivera</text>
+  </g>
+</svg>
